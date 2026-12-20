@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_lockscreen_media_style_title">锁屏音乐封面样式</string>
+    <string-array name="aios_lockscreen_media_style_entries">
+        <item>居中封面 + 模糊壁纸（AiOS 默认）</item>
+        <item>全屏封面（经典样式）</item>
+        <item>关闭</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_lockscreen_media_style_title">Lockscreen music cover style</string>
+    <string-array name="aios_lockscreen_media_style_entries">
+        <item>Centered cover + blurred wallpaper (AiOS)</item>
+        <item>Fullscreen cover (Classic)</item>
+        <item>Off</item>
+    </string-array>
+    <string-array name="aios_lockscreen_media_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

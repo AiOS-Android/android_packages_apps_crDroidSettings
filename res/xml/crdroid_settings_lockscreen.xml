@@ -23,6 +23,14 @@
         android:key="lockscreen_interface_category"
         android:title="@string/lockscreen_interface_category">
 
+        <com.crdroid.settings.preferences.SystemSettingListPreference
+            android:key="aios_lockscreen_media_style"
+            android:icon="@drawable/ic_movie"
+            android:title="@string/aios_lockscreen_media_style_title"
+            android:entries="@array/aios_lockscreen_media_style_entries"
+            android:entryValues="@array/aios_lockscreen_media_style_values"
+            android:defaultValue="0" />
+
         <lineageos.preference.LineageSecureSettingSwitchPreference
             android:key="lockscreen_media_metadata"
             android:icon="@drawable/ic_movie"

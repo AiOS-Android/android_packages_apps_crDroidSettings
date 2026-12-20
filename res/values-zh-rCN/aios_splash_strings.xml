@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_splash_themed_icons_title">启动画面跟随主题图标</string>
+    <string name="aios_splash_themed_icons_summary">开启桌面主题图标时，应用启动页同步显示主题图标</string>
+    <string name="aios_force_cold_splash_title">强制应用冷启动显示图标画面</string>
+    <string name="aios_force_cold_splash_summary">忽略应用对启动画面的屏蔽，统一显示冷启动图标页</string>
+</resources>

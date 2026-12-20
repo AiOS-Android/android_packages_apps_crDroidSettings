@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_volume_style_title">Volume panel style</string>
+    <string-array name="aios_volume_style_entries">
+        <item>Material You (Default)</item>
+        <item>Compact Slim</item>
+        <item>Wide Pill (HyperOS)</item>
+        <item>Accent Outline Card</item>
+    </string-array>
+    <string-array name="aios_volume_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+</resources>

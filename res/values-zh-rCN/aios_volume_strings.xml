@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_volume_style_title">音量条样式</string>
+    <string-array name="aios_volume_style_entries">
+        <item>Material You（默认圆角柱）</item>
+        <item>极简细条</item>
+        <item>宽胶囊（类 HyperOS）</item>
+        <item>主题色描边卡片</item>
+    </string-array>
+</resources>

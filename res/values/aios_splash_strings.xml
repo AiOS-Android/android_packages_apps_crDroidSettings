@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_splash_themed_icons_title">Themed icons on splash screen</string>
+    <string name="aios_splash_themed_icons_summary">Display matching Material You themed icons on app launch splash screens when home themed icons are enabled</string>
+    <string name="aios_force_cold_splash_title">Force cold-start splash screen icons</string>
+    <string name="aios_force_cold_splash_summary">Ignore app preview suppression and uniformly display centered icon splash screens on cold launches</string>
+</resources>

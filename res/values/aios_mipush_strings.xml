@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="aios_mipush_spoof_title">MiPush Spoofing</string>
+    <string name="aios_mipush_spoof_summary">Spoof MIUI properties per app for external MiPushFramework / XMSF</string>
+    <string name="aios_mipush_spoof_footer">Only checked apps receive MIUI system properties so they register with external MiPushFramework / XMSF without affecting the rest of the system. Force-stop and reopen the app after toggling.</string>
+</resources>

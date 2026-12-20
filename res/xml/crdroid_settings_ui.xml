@@ -120,4 +120,20 @@
         android:summary="@string/theme_customization_icon_shape_summary"
         android:fragment="com.crdroid.settings.fragments.ui.IconShapes"/>
 
+    <!-- AiOS SplashScreen: themed icons -->
+    <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+        android:key="aios_splash_themed_icons"
+        android:icon="@drawable/ic_themes"
+        android:title="@string/aios_splash_themed_icons_title"
+        android:summary="@string/aios_splash_themed_icons_summary"
+        android:defaultValue="true" />
+
+    <!-- AiOS SplashScreen: force cold start icon splash -->
+    <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+        android:key="aios_force_cold_splash"
+        android:icon="@drawable/ic_fullscreen"
+        android:title="@string/aios_force_cold_splash_title"
+        android:summary="@string/aios_force_cold_splash_summary"
+        android:defaultValue="true" />
+
 </PreferenceScreen>
