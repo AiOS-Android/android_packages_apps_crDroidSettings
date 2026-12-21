@@ -1,7 +1,10 @@
 package com.crdroid.settings.fragments;
 
-import android.app.AlertDialog;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
+import android.util.Log;
 import androidx.preference.Preference;
 
 import com.android.internal.logging.nano.MetricsProto;
@@ -15,6 +18,7 @@ public class About extends SettingsPreferenceFragment {
 
     public static final String TAG = "About";
     private static final String KEY_CRDROID_SOURCE = "crdroid_source";
+    private static final String URL_AIOS_GITHUB = "https://github.com/AiOS-Android/android";
     private Preference mSourceUrl;
 
     @Override
@@ -26,12 +30,13 @@ public class About extends SettingsPreferenceFragment {
 
     @Override
     public boolean onPreferenceTreeClick(Preference preference) {
-        if (preference == mSourceUrl && getContext() != null) {
-            new AlertDialog.Builder(getContext())
-                    .setTitle(R.string.crdroid_source_title)
-                    .setMessage("未搭建仓库……")
-                    .setPositiveButton(android.R.string.ok, null)
-                    .show();
+        if (preference == mSourceUrl) {
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(URL_AIOS_GITHUB));
+            try {
+                startActivity(intent);
+            } catch (ActivityNotFoundException e) {
+                Log.w(TAG, "No browser found to open " + URL_AIOS_GITHUB, e);
+            }
             return true;
         }
         return super.onPreferenceTreeClick(preference);
